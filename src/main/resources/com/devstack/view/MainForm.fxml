@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="context" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="616.0" prefWidth="433.0" style="-fx-background-radius: 10;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.devstack.controller.MainFormController">
+   <children>
+      <ImageView fitHeight="616.0" fitWidth="433.0" pickOnBounds="true">
+         <image>
+            <Image url="@images/home-image.jpg" />
+         </image>
+      </ImageView>
+      <AnchorPane layoutX="31.0" layoutY="423.0" prefHeight="178.0" prefWidth="371.0" style="-fx-background-color: rgba(255,255,255,0.6); -fx-background-radius: 10;">
+         <children>
+            <Button focusTraversable="false" layoutX="32.0" layoutY="77.0" mnemonicParsing="false" onMouseClicked="#openRegisterForm" prefHeight="47.0" prefWidth="307.0" style="-fx-background-radius: 10; -fx-background-color: #FFFFFF; -fx-border-color: #008EB1; -fx-border-radius: 10; -fx-border-width: 2;" text="Register" textFill="#008eb1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <Text fill="#0b0a0a" layoutX="129.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Continue as a guest" underline="true">
+               <font>
+                  <Font size="13.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Text>
+            <Button focusTraversable="false" layoutX="32.0" layoutY="18.0" mnemonicParsing="false" onMouseClicked="#openLoginForm" prefHeight="47.0" prefWidth="307.0" style="-fx-background-color: #008eb1; -fx-background-radius: 10;" text="Login" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </AnchorPane>
+      <ImageView fitHeight="70.0" fitWidth="70.0" layoutX="181.0" layoutY="83.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/black-water-waves.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="108.0" layoutY="185.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Paradise Resort">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Text>
+      <Text fill="#0b0a0a" layoutX="157.0" layoutY="207.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" Coastal luxury living">
+         <font>
+            <Font size="13.0" />
+         </font></Text>
+   </children>
+</AnchorPane>
